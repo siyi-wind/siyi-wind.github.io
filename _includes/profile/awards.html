@@ -1,0 +1,11 @@
+<section id="awards" class="profile-section" aria-labelledby="awards-heading" data-section>
+  <div class="section-heading"><h2 id="awards-heading">Honors &amp; Awards</h2></div>
+  <ul class="dated-list awards-list">
+    {% for award in site.data.awards %}
+    <li{% if award.featured %} class="award-featured"{% endif %}>
+      <span class="item-date">{{ award.date }}</span>
+      <span class="award-copy"><strong>{{ award.title }}</strong>, {{ award.detail }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

@@ -1,0 +1,87 @@
+- date: "2026-11-01"
+  label: "Nov 2026"
+  text: "Invited to attend the **Meta AI Scholars Summit** at Meta headquarters."
+
+- date: "2026-06-01"
+  label: "Jun 2026"
+  text: "Reviewer for NeurIPS 2026, BMVC 2026, and the 11th ISIC Workshop @ MICCAI 2026."
+
+- date: "2026-05-01"
+  label: "May 2026"
+  text: "Program Chair of the [MICCAI 2026 MultiTAB Workshop](https://multitab-miccai-2026.github.io/)."
+
+- date: "2026-03-01"
+  label: "Mar 2026"
+  text: "Reviewer for MICCAI 2026."
+
+- date: "2026-01-01"
+  label: "Jan 2026"
+  text: "Our collaborative image registration paper [AC-CAR](https://ieeexplore.ieee.org/abstract/document/11345324) was **accepted by IEEE TMI**."
+
+- date: "2026-01-01"
+  label: "Jan 2026"
+  text: "[DyMo](https://openreview.net/forum?id=PWhDUWRVhM&noteId=PWhDUWRVhM) was **accepted by ICLR 2026**."
+
+- date: "2025-10-01"
+  label: "Oct 2025"
+  text: "Reviewer for ICLR 2026."
+
+- date: "2025-06-01"
+  label: "Jun 2025"
+  text: "Reviewer for the 10th ISIC Workshop @ MICCAI 2025."
+
+- date: "2025-03-01"
+  label: "Mar 2025"
+  text: "Reviewer for ICCV 2025 and MICCAI 2025."
+
+- date: "2025-02-01"
+  label: "Feb 2025"
+  text: "[STiL](https://openaccess.thecvf.com/content/CVPR2025/html/Du_STiL_Semi-supervised_Tabular-Image_Learning_for_Comprehensive_Task-Relevant_Information_Exploration_in_CVPR_2025_paper.html) was **accepted by CVPR 2025**."
+
+- date: "2024-12-01"
+  label: "Dec 2024"
+  text: "Reviewer for CVPR 2025."
+
+- date: "2024-07-01"
+  label: "Jul 2024"
+  text: "Two collaborative papers were **accepted** by the [MLMI](https://mlmi.net/) and [MBIR](https://www.wbir.info/) Workshops @ MICCAI 2024, respectively."
+
+- date: "2024-07-01"
+  label: "Jul 2024"
+  text: "[TIP](https://dl.acm.org/doi/abs/10.1007/978-3-031-72633-0_27) was **accepted by ECCV 2024**."
+
+- date: "2024-06-01"
+  label: "Jun 2024"
+  text: "Reviewer for the 9th ISIC Workshop @ MICCAI 2024."
+
+- date: "2024-05-01"
+  label: "May 2024"
+  text: "Reviewer for MICCAI 2024."
+
+- date: "2023-10-01"
+  label: "Oct 2023"
+  text: "AViT received the **Best Paper Award** at the 8th ISIC Workshop @ MICCAI 2023."
+
+- date: "2023-10-01"
+  label: "Oct 2023"
+  text: "I joined Imperial College London as a **PhD student with a full scholarship**."
+
+- date: "2023-09-01"
+  label: "Sep 2023"
+  text: "I graduated from the University of British Columbia."
+
+- date: "2023-07-01"
+  label: "Jul 2023"
+  text: "AViT and Continual-GEN were **accepted** by the 8th ISIC Workshop @ MICCAI 2023 (approximately 20% acceptance rate)."
+
+- date: "2023-06-01"
+  label: "Jun 2023"
+  text: "MDViT was **accepted by MICCAI 2023**."
+
+- date: "2023-05-01"
+  label: "May 2023"
+  text: "FairDisCo received the **Best Paper Award** at the 7th ISIC Workshop @ ECCV 2022."
+
+- date: "2022-08-01"
+  label: "Aug 2022"
+  text: "FairDisCo was **accepted** by the 7th ISIC Workshop @ ECCV 2022 (approximately 20% acceptance rate)."

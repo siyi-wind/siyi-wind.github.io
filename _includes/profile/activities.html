@@ -1,0 +1,16 @@
+<section id="activities" class="profile-section activities-section" aria-labelledby="activities-heading" data-section>
+  <div class="section-heading"><h2 id="activities-heading">Activities</h2></div>
+  {% for group in site.data.activities %}
+  <div class="activity-group">
+    <h3>{{ group.title }}</h3>
+    <ul class="dated-list">
+      {% for item in group.items %}
+      <li>
+        <span class="item-date">{{ item.date }}</span>
+        <div class="activity-copy"><strong>{{ item.title }}</strong>{% if item.detail %}, <div class="activity-detail">{{ item.detail | markdownify }}</div>{% endif %}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

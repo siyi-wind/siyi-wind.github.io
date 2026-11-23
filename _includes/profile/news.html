@@ -1,0 +1,12 @@
+<section id="news" class="profile-section news-section" aria-labelledby="news-heading" data-section>
+  <div class="section-heading">
+    <h2 id="news-heading">News</h2>
+  </div>
+  <div class="news-window" tabindex="0" role="region" aria-labelledby="news-heading">
+    <ul class="news-list">
+      {% for item in site.data.news %}
+      <li><time datetime="{{ item.date }}">{{ item.label }}</time><div>{{ item.text | markdownify }}</div></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

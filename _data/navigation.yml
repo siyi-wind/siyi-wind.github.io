@@ -1,28 +1,20 @@
-# main links links
 main:
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Activities"
-    url: /activities/    
-  
-  - title: "Awards"
-    url: /awards/     
-
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  - title: "CV"
+  - title: About
+    url: /#about
+    section: about
+  - title: News
+    url: /#news
+    section: news
+  - title: Research
+    url: /#research
+    section: research
+  - title: Awards
+    url: /#awards
+    section: awards
+  - title: Activities
+    url: /#activities
+    section: activities
+  - title: CV
     url: /files/siyi_CV.pdf
-
-  - title: "Misc"
+  - title: Misc
     url: /misc/
-    
-  # - title: "Guide"
-  #   url: /markdown/

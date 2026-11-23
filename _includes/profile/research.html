@@ -1,0 +1,46 @@
+<section id="research" class="profile-section" aria-labelledby="research-heading" data-section>
+  <div class="section-heading">
+    <h2 id="research-heading">Research</h2>
+    <a class="section-link" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Full list on Google Scholar</a>
+  </div>
+  <div class="research-controls" data-research-controls hidden>
+    <div class="research-views" role="group" aria-label="Research selection">
+      <button type="button" data-research-view="selected" aria-pressed="true" aria-controls="research-list">Selected</button>
+      <button type="button" data-research-view="all" aria-pressed="false" aria-controls="research-list">All</button>
+    </div>
+    <div class="research-topics" data-research-topics role="group" aria-label="Research topic" hidden>
+      <button type="button" data-research-topic="all" aria-pressed="true" aria-controls="research-list">All Topics</button>
+      {% for topic in site.data.research_topics %}
+      <button type="button" data-research-topic="{{ topic.id }}" aria-pressed="false" aria-controls="research-list">{% if topic.id == 'vision-language' %}Vision-Language{% else %}{{ topic.title }}{% endif %}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="research-count" data-research-count role="status" aria-live="polite" aria-atomic="true">{{ site.data.research.size }} works</p>
+  <div id="research-list" class="research-list">
+    {% for work in site.data.research %}
+    <article class="research-item" data-research-item data-selected="{{ work.selected }}" data-topics="{{ work.topics | join: ' ' }}" aria-labelledby="work-{{ work.id }}">
+      <a class="research-image{% unless work.image %} research-image--text{% endunless %}" href="{{ work.url }}" target="_blank" rel="noopener noreferrer" aria-label="Read {{ work.short_name | escape }}">
+        {% if work.image %}
+        <img src="{{ work.image | relative_url }}" alt="{{ work.short_name | escape }} research overview" loading="lazy" width="512" height="360">
+        {% else %}
+        <span class="research-teaser-name" aria-hidden="true">{{ work.short_name }}</span>
+        <span class="research-teaser-label" aria-hidden="true">{{ work.teaser_label }}</span>
+        {% endif %}
+      </a>
+      <div class="research-copy">
+        <div class="research-meta">
+          {% if work.id == 'dymo' %}<span class="work-name">{{ work.short_name }}</span>{% endif %}
+          <span class="venue">{{ work.venue }} <span>{{ work.year }}</span></span>
+          {% if work.distinction %}<span class="distinction">{{ work.distinction }}</span>{% endif %}
+        </div>
+        <h3 id="work-{{ work.id }}"><a href="{{ work.url }}" target="_blank" rel="noopener noreferrer">{{ work.title }}</a></h3>
+        <div class="research-authors">{{ work.authors | markdownify }}</div>
+        <p class="research-summary">{{ work.summary }}</p>
+        <ul class="research-links" aria-label="{{ work.short_name | escape }} resources">
+          {% for resource in work.links %}<li><a href="{{ resource.url }}" target="_blank" rel="noopener noreferrer">{{ resource.label }}</a></li>{% endfor %}
+        </ul>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>

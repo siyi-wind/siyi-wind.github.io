@@ -1,20 +1,17 @@
 ---
-layout: archive
-title: "Hobbies"
+layout: profile
+title: "Beyond research"
 permalink: /misc/
-author_profile: true
+excerpt: "Photography and interests outside research."
+author_profile: false
 ---
 
-<!-- {% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %} -->
-
-I like photography and yoga. Some of my photos were curated on [Unsplash](https://unsplash.com/@siyiwind).
-
-<img align="left" width="800" src="/images/siyi_photography.png" style="margin-right: 15px" /> 
+<section class="misc-page" aria-labelledby="misc-heading">
+  <span class="eyebrow">A little outside the lab</span>
+  <h1 id="misc-heading">Beyond research</h1>
+  <p>I enjoy photography and yoga. Some of my photos were curated on <a href="https://unsplash.com/@siyiwind" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
+  <figure class="photography">
+    <img src="{{ '/images/siyi_photography.png' | relative_url }}" alt="A selection of photographs by Siyi Du" loading="lazy">
+    <figcaption>A few moments through my lens. More on <a href="https://unsplash.com/@siyiwind" target="_blank" rel="noopener noreferrer">Unsplash</a>.</figcaption>
+  </figure>
+</section>

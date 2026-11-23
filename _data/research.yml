@@ -1,0 +1,191 @@
+- id: dymo
+  short_name: DyMo
+  title: Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification
+  authors: "**Siyi Du**, Xinzhe Luo, Declan P. O'Regan, Chen Qin"
+  venue: ICLR
+  year: 2026
+  image: /images/siyi_ICLR2026_DyMo.jpg
+  url: https://openreview.net/forum?id=PWhDUWRVhM&noteId=PWhDUWRVhM
+  summary: Dynamic modality selection at inference time for classification with incomplete multimodal data.
+  topics: [multimodal]
+  selected: true
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2601.22853
+    - label: Code
+      url: https://github.com/siyi-wind/DyMo
+
+- id: sgf-mri
+  short_name: SGF-MRI
+  title: "SGF-MRI: Structure guided fusion for multi-contrast MRI super-resolution and reconstruction"
+  authors: "Shaoming Zheng, **Siyi Du**, Chen Qin"
+  venue: Pattern Recognition
+  year: 2026
+  image: /images/siyi_PR2026_SGF-MRI.png
+  url: https://doi.org/10.1016/j.patcog.2026.114188
+  summary: Fuses structural information across MRI contrasts for efficient super-resolution and accelerated reconstruction.
+  topics: [computer-vision]
+  selected: false
+  links:
+    - label: Paper
+      url: https://doi.org/10.1016/j.patcog.2026.114188
+
+- id: ac-car
+  short_name: AC-CAR
+  title: Adaptive Conditional Contrast-Agnostic Deformable Image Registration with Uncertainty Estimation
+  authors: "Yinsong Wang, Xinzhe Luo, **Siyi Du**, Chen Qin"
+  venue: IEEE Transactions on Medical Imaging (TMI)
+  year: 2026
+  image: /images/siyi_TMI2026_AC-CAR.png
+  url: https://doi.org/10.1109/TMI.2026.3652830
+  summary: Contrast-invariant feature learning enables deformable registration on unseen imaging contrasts, with uncertainty estimation.
+  topics: [computer-vision]
+  selected: false
+  links:
+    - label: Paper
+      url: https://doi.org/10.1109/TMI.2026.3652830
+    - label: arXiv
+      url: https://arxiv.org/abs/2601.05981
+    - label: Code
+      url: https://github.com/Yinsong0510/AC-CAR
+
+- id: stil
+  short_name: STiL
+  title: "STiL: Semi-supervised Tabular-Image Learning for Comprehensive Task-Relevant Information Exploration in Multimodal Classification"
+  authors: "**Siyi Du**, Xinzhe Luo, Declan P. O'Regan, Chen Qin"
+  venue: CVPR
+  year: 2025
+  image: /images/siyi_CVPR2025_STiL.jpg
+  url: https://openaccess.thecvf.com/content/CVPR2025/html/Du_STiL_Semi-supervised_Tabular-Image_Learning_for_Comprehensive_Task-Relevant_Information_Exploration_in_CVPR_2025_paper.html
+  summary: Semi-supervised learning explores task-relevant information across tabular and image data for multimodal classification.
+  topics: [multimodal]
+  selected: true
+  links:
+    - label: arXiv
+      url: http://arxiv.org/abs/2503.06277
+    - label: Code
+      url: https://github.com/siyi-wind/STiL
+    - label: Video
+      url: https://www.youtube.com/watch?v=-q3H0M4BpnE
+
+- id: tip
+  short_name: TIP
+  title: "TIP: Tabular-Image Pre-training for Multimodal Classification with Incomplete Data"
+  authors: "**Siyi Du**, Shaoming Zheng, Yinsong Wang, Wenjia Bai, Declan P. O'Regan, Chen Qin"
+  venue: ECCV
+  year: 2024
+  image: /images/siyi_ECCV2024_TIP.jpg
+  url: https://dl.acm.org/doi/abs/10.1007/978-3-031-72633-0_27
+  summary: Tabular-image pretraining learns multimodal representations from incomplete data for classification.
+  topics: [multimodal]
+  selected: true
+  links:
+    - label: arXiv
+      url: http://arxiv.org/abs/2407.07582
+    - label: Code
+      url: https://github.com/siyi-wind/TIP
+    - label: Video
+      url: https://www.youtube.com/watch?v=-3_ccGxa4_4
+
+- id: avit
+  short_name: AViT
+  title: "AViT: Adapting Vision Transformers for Small Skin Lesion Segmentation Datasets"
+  authors: "**Siyi Du**, Nourhan Bayasi, Ghassan Hamarneh, Rafeef Garbi"
+  venue: MICCAI 8th ISIC Workshop
+  year: 2023
+  image: /images/siyi_MICCAIW2023_AViT.png
+  url: https://link.springer.com/chapter/10.1007/978-3-031-47401-9_3
+  summary: Adapting vision transformers to skin lesion segmentation with small datasets.
+  topics: [computer-vision]
+  selected: true
+  distinction: Best Paper Award
+  links:
+    - label: arXiv
+      url: http://arxiv.org/abs/2307.13897
+    - label: Code
+      url: https://github.com/siyi-wind/AViT
+
+- id: mdvit
+  short_name: MDViT
+  title: "MDViT: Multi-domain Vision Transformer for Small Medical Image Segmentation Datasets"
+  authors: "**Siyi Du**, Nourhan Bayasi, Ghassan Hamarneh, Rafeef Garbi"
+  venue: MICCAI
+  year: 2023
+  image: /images/siyi_MICCAI2023_MDViT.png
+  url: https://link.springer.com/chapter/10.1007/978-3-031-43901-8_43
+  summary: A multi-domain vision transformer for medical image segmentation with small datasets.
+  topics: [computer-vision]
+  selected: true
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2307.02100
+    - label: Code
+      url: https://github.com/siyi-wind/MDViT
+
+- id: continual-gen
+  short_name: Continual-GEN
+  title: "Continual-GEN: Continual Group Ensembling for Domain-agnostic Skin Lesion Classification"
+  authors: "Nourhan Bayasi, **Siyi Du**, Ghassan Hamarneh, Rafeef Garbi"
+  venue: MICCAI 8th ISIC Workshop
+  year: 2023
+  image: /images/siyi_MICCAIW2023_Continual-GEN.png
+  url: https://link.springer.com/chapter/10.1007/978-3-031-47401-9_1
+  summary: Continual group ensembling for skin lesion classification across domains.
+  topics: [computer-vision]
+  selected: false
+  distinction: Oral
+  links:
+    - label: PDF
+      url: https://workshop2023.isic-archive.com/paper_bayasi.pdf
+    - label: Code
+      url: https://github.com/nourhanb/Continual-GEN
+
+- id: masters-thesis
+  short_name: Master's Thesis
+  title: "Deep Learning for Dermatology: Contributions in Model Fairness, Multi-domain Adaptation, and Light-weight Efficiency"
+  authors: "**Siyi Du**"
+  venue: Master's Thesis, University of British Columbia
+  year: 2023
+  image: /images/siyi_MasterThesis2023.png
+  url: https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0435879
+  summary: Deep learning for dermatology, covering model fairness, multi-domain adaptation, and lightweight efficiency.
+  topics: [computer-vision]
+  selected: false
+  distinction: A+
+  links:
+    - label: Video
+      url: https://www.youtube.com/watch?v=0evv4Hy_ZrY
+
+- id: fairdisco
+  short_name: FairDisCo
+  title: "FairDisCo: Fairer AI in Dermatology via Disentanglement Contrastive Learning"
+  authors: "**Siyi Du**, Ben Hers, Nourhan Bayasi, Ghassan Hamarneh, Rafeef Garbi"
+  venue: ECCV 7th ISIC Workshop
+  year: 2022
+  image: /images/siyi_ECCVW2022_FairDisCo.png
+  url: https://link.springer.com/chapter/10.1007/978-3-031-25069-9_13
+  summary: Disentanglement contrastive learning addresses model fairness in dermatology.
+  topics: [computer-vision]
+  selected: true
+  distinction: Best Paper Award
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2208.10013
+    - label: Code
+      url: https://github.com/siyi-wind/FairDisCo
+
+- id: kbgn
+  short_name: KBGN
+  title: "KBGN: Knowledge-Bridge Graph Network for Adaptive Vision-Text Reasoning in Visual Dialogue"
+  authors: "Xiaoze Jiang, **Siyi Du**, Zengchang Qin, Yajing Sun, Jing Yu"
+  venue: ACM International Conference on Multimedia (ACM MM)
+  year: 2020
+  image: /images/siyi_ACMMM2020_KBGN.png
+  url: https://dl.acm.org/doi/abs/10.1145/3394171.3413826
+  summary: A knowledge-bridge graph network connects vision and text for adaptive reasoning in visual dialogue.
+  topics: [vision-language]
+  selected: false
+  distinction: Oral
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2008.04858

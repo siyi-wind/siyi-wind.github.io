@@ -1,0 +1,11 @@
+- id: multimodal
+  title: Multimodal Learning
+  description: Learning from complementary data sources, with a focus on incomplete modalities, self- and semi-supervised representation learning, and adaptive modality selection.
+
+- id: vision-language
+  title: Vision-Language & MLLMs
+  description: Vision-language reasoning, with earlier work in visual dialogue. Current work focuses on multimodal large language models and vision-language pretraining for 3D medical data.
+
+- id: computer-vision
+  title: Computer Vision
+  description: Computer vision for medical imaging, spanning segmentation, reconstruction, and registration, with a focus on domain adaptation, fairness, and efficient learning from limited data.
