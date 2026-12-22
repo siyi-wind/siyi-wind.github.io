@@ -1,3 +1,18 @@
+- id: dual-med
+  short_name: DUAL-Med
+  title: "DUAL-Med: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training"
+  authors: "**Siyi Du**, Yizeng Han, Fei Du, Chaohui Yu, Fan Wang, Chen Qin"
+  venue: arXiv preprint
+  year: 2026
+  teaser_label: 3D Medical Vision-Language Pre-training
+  url: https://arxiv.org/abs/2612.06730
+  summary: Dynamic layer fusion learns global semantics and fine-grained local representations from 3D medical images and radiology reports.
+  topics: [vision-language]
+  selected: true
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2612.06730
+
 - id: dymo
   short_name: DyMo
   title: Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification
